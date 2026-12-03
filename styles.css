@@ -1,0 +1,117 @@
+/* Jamaican Economics Olympiad — 2027 */
+/* Responsive layout and reusable component styles. */
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #17243b; background: #f4f7fb; line-height: 1.6; }
+
+.site-header { background:#092b55; color:#ffffff; padding:22px 6%; border-bottom:5px solid #e0ad35; }
+.header-inner { max-width:1160px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px; }
+.brand { color:#ffffff; text-decoration:none; font-size:18px; font-weight:800; letter-spacing:0.4px; }
+.primary-nav { display:flex; flex-wrap:wrap; gap:17px; }
+.nav-link { color:#ffffff; text-decoration:none; font-size:14px; }
+.hero { background:linear-gradient(135deg, #092b55 0%, #12528a 68%, #167c91 100%); color:#ffffff; padding:76px 6% 72px; }
+.container { max-width:1160px; margin:0 auto; }
+.eyebrow { margin:0 0 14px; color:#f5cf70; text-transform:uppercase; letter-spacing:2px; font-size:13px; font-weight:700; }
+.hero-title { max-width:850px; margin:0; font-size:clamp(38px, 6vw, 68px); line-height:1.06; letter-spacing:-1.5px; }
+.hero-tagline { max-width:720px; margin:22px 0 0; font-size:clamp(18px, 2.4vw, 24px); color:#e5f1fb; }
+.hero-description { max-width:760px; margin:20px 0 28px; color:#eaf3fb; font-size:17px; }
+.hero-actions { display:flex; flex-wrap:wrap; align-items:center; gap:14px; }
+.button-primary { display:inline-block; background:#e0ad35; color:#102746; text-decoration:none; font-weight:800; padding:14px 23px; border-radius:5px; }
+.button-secondary { display:inline-block; color:#ffffff; text-decoration:none; font-weight:700; padding:13px 20px; border:1px solid rgba(255,255,255,0.65); border-radius:5px; }
+.registration-note { margin:17px 0 0; color:#d5e5f3; font-size:13px; }
+.stats-section { padding:30px 6%; background:#ffffff; }
+.stats-grid { max-width:1160px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:18px; }
+.stat-card-gold { padding:15px 18px; border-left:4px solid #e0ad35; background:#f4f7fb; }
+.stat-label { margin:0; color:#60728a; font-size:12px; font-weight:700; text-transform:uppercase; }
+.stat-value { margin:3px 0 0; color:#092b55; font-size:22px; font-weight:800; }
+.stat-card-teal { padding:15px 18px; border-left:4px solid #16849a; background:#f4f7fb; }
+.section { padding:70px 6%; background:#f4f7fb; }
+.about-layout { max-width:1160px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:42px; align-items:start; }
+.section-eyebrow { margin:0 0 8px; color:#16849a; font-size:13px; font-weight:800; text-transform:uppercase; letter-spacing:1.5px; }
+.section-title { margin:0 0 18px; color:#092b55; font-size:34px; line-height:1.15; }
+.body-copy { margin:0 0 15px; }
+.body-copy-last { margin:0; }
+.objectives-card { background:#ffffff; padding:28px; border-radius:9px; box-shadow:0 8px 26px rgba(9,43,85,0.08); }
+.card-title { margin:0 0 15px; color:#092b55; font-size:21px; }
+.objectives-list { margin:0; padding-left:20px; }
+.section-white { padding:70px 6%; background:#ffffff; }
+.section-heading { margin:0 0 12px; color:#092b55; font-size:34px; }
+.section-intro { max-width:780px; margin:0 0 32px; color:#53657b; }
+.stages-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:22px; }
+.stage-card { padding:28px; border-radius:9px; background:#f4f7fb; border-top:5px solid #16849a; }
+.stage-label { margin:0 0 7px; color:#16849a; font-size:12px; font-weight:800; letter-spacing:1px; text-transform:uppercase; }
+.stage-title { margin:0 0 13px; color:#092b55; font-size:24px; }
+.list-intro { margin:0 0 7px; font-weight:800; color:#092b55; }
+.assessment-list { margin:0 0 16px; padding-left:20px; }
+.stage-details { padding-top:13px; border-top:1px solid #d9e2ec; color:#43566e; font-size:14px; }
+.stage-card-final { padding:28px; border-radius:9px; background:#f4f7fb; border-top:5px solid #e0ad35; }
+.stage-label-gold { margin:0 0 7px; color:#9a7016; font-size:12px; font-weight:800; letter-spacing:1px; text-transform:uppercase; }
+.assessment-note { margin-top:24px; padding:20px 23px; background:#fff8e8; border-left:4px solid #e0ad35; border-radius:4px; }
+.note-emphasis { color:#6e5010; }
+.subjects-intro { margin:0 0 30px; color:#53657b; }
+.subjects-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(235px, 1fr)); gap:16px; }
+.subject-card { background:#ffffff; padding:22px; border-radius:8px; box-shadow:0 4px 15px rgba(9,43,85,0.05); }
+.subject-title { margin:0 0 10px; color:#092b55; font-size:18px; }
+.two-column-layout { max-width:1160px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:40px; }
+.subsection-title { margin:0 0 17px; color:#092b55; font-size:34px; }
+.paragraph-spaced { margin:0 0 14px; }
+.eligibility-card { padding:28px; background:#f4f7fb; border-radius:9px; }
+.eligibility-title { margin:0 0 16px; color:#092b55; font-size:22px; }
+.eligibility-copy { margin:0 0 12px; }
+.eligibility-list { margin:0; padding-left:22px; }
+.eligibility-list-item { margin-bottom:10px; }
+.international-note { margin-top:22px; padding:17px; background:#fff8e8; border-radius:5px; }
+.note-label { margin:0; color:#78570e; font-size:12px; font-weight:800; text-transform:uppercase; }
+.note-copy { margin:15px 0 0; color:#53657b; font-size:14px; }
+.international-section { padding:62px 6%; background:#092b55; color:#ffffff; }
+.international-layout { max-width:1160px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:35px; align-items:center; }
+.international-eyebrow { margin:0 0 8px; color:#f5cf70; font-size:13px; font-weight:800; text-transform:uppercase; letter-spacing:1.5px; }
+.international-title { margin:0 0 14px; font-size:30px; line-height:1.2; }
+.international-copy { margin:0; color:#e0eaf4; }
+.international-card { padding:24px; background:rgba(255,255,255,0.09); border:1px solid rgba(255,255,255,0.2); border-radius:8px; }
+.international-card-label { margin:0 0 6px; color:#f5cf70; font-size:12px; font-weight:800; text-transform:uppercase; }
+.international-card-value { margin:0 0 8px; font-size:25px; font-weight:800; }
+.international-footnote { max-width:1160px; margin:25px auto 0; padding-top:18px; border-top:1px solid rgba(255,255,255,0.22); color:#cbdbea; font-size:13px; }
+.resources-intro { margin:0 0 28px; color:#53657b; }
+.resource-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:18px; }
+.resource-card { padding:23px; background:#ffffff; border-radius:8px; }
+.resource-title { margin:0 0 9px; color:#092b55; }
+.resource-status { margin:14px 0 0; color:#8a6a22; font-size:13px; font-weight:700; }
+.materials-heading { margin:34px 0 15px; color:#092b55; font-size:22px; }
+.materials-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:15px; }
+.material-card { padding:20px; background:#ffffff; border-radius:7px; }
+.resource-link { color:#126b91; }
+.faq-container { max-width:960px; margin:0 auto; }
+.faq-title { margin:0 0 25px; color:#092b55; font-size:34px; }
+.faq-item { padding:16px 0; border-bottom:1px solid #dce4ed; }
+.inline-link { color:#126b91; font-weight:700; }
+.closing-section { padding:58px 6%; background:#e9f1f8; text-align:center; }
+.closing-inner { max-width:780px; margin:0 auto; }
+.closing-title { margin:0 0 13px; color:#092b55; font-size:clamp(29px, 4vw, 42px); }
+.closing-copy { margin:0 0 23px; color:#53657b; }
+.closing-button { display:inline-block; padding:15px 27px; border-radius:5px; background:#092b55; color:#ffffff; text-decoration:none; font-weight:800; }
+.site-footer { padding:28px 6%; background:#061d3a; color:#d5e1ed; }
+.footer-inner { max-width:1160px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:18px; align-items:center; }
+.footer-brand { margin:0; color:#ffffff; font-weight:800; }
+.footer-description { margin:4px 0 0; font-size:13px; }
+.footer-link { color:#f5cf70; text-decoration:none; font-size:13px; font-weight:700; }
+
+.objectives-list li { margin-bottom: 9px; }
+.subject-card p, .material-card p { margin: 0; }
+.subject-card p { color: #53657b; font-size: 14px; }
+.faq-item summary { color: #092b55; font-weight: 700; cursor: pointer; }
+.faq-item p { margin: 12px 0 0; color: #53657b; }
+.material-card h4 { margin: 0 0 8px; color: #092b55; }
+.material-card p { font-size: 14px; color: #53657b; }
+
+a:focus-visible, summary:focus-visible { outline: 3px solid #e0ad35; outline-offset: 3px; }
+@media (max-width: 640px) {
+  .site-header { padding: 18px 5%; }
+  .hero, .section, .section-white, .international-section, .closing-section { padding-left: 5%; padding-right: 5%; }
+  .primary-nav { gap: 10px 14px; }
+  .brand { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
