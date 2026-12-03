@@ -78,6 +78,7 @@ body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #17243b; bac
 .resource-card { padding:23px; background:#ffffff; border-radius:8px; }
 .resource-title { margin:0 0 9px; color:#092b55; }
 .resource-status { margin:14px 0 0; color:#8a6a22; font-size:13px; font-weight:700; }
+.resource-status a {display:inline-block; padding:10px 16px; background:#16849a; color:#ffffff; text-decoration:none; border-radius:6px; }
 .materials-heading { margin:34px 0 15px; color:#092b55; font-size:22px; }
 .materials-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:15px; }
 .material-card { padding:20px; background:#ffffff; border-radius:7px; }
